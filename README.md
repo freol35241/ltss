@@ -1,5 +1,7 @@
 **No longer maintained, see https://github.com/freol35241/ltss/issues/277**
 
+**Maintained fork:** [jodur/ltss](https://github.com/jodur/ltss) keeps LTSS working with current Home Assistant releases. It fixes the Home Assistant 2026.12 connection failure ([#314](https://github.com/freol35241/ltss/issues/314)), no longer drops states while the database is unreachable, and stores states with NUL characters in their attributes. It is a drop-in replacement: no database or configuration changes.
+
 
 Long time state storage (LTSS) custom component for Home Assistant
 ========================================
