@@ -1,5 +1,9 @@
 **No longer maintained, see https://github.com/freol35241/ltss/issues/277**
 
+**Maintained fork:** [jodur/ltss](https://github.com/jodur/ltss) keeps LTSS working with current Home Assistant releases. It fixes the Home Assistant 2026.12 connection failure ([#314](https://github.com/freol35241/ltss/issues/314)), no longer drops states while the database is unreachable, stores states with NUL characters in their attributes, and follows the current recorder for shutdown and attribute encoding (states changing during shutdown are kept; NaN/Infinity no longer make a row fail). It is a drop-in replacement: no database or configuration changes.
+
+**Setting up TimescaleDB history for the first time?** Consider [Scribe](https://github.com/jonathan-gtd/scribe) instead: it is actively developed and offers more features (batched asynchronous writes, compression and retention policies, rollups, context tables). The fork above is meant for existing LTSS users whose dashboards and integrations depend on the `ltss` table.
+
 
 Long time state storage (LTSS) custom component for Home Assistant
 ========================================
